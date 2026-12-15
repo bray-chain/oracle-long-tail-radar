@@ -1,0 +1,958 @@
+{
+ "fetchedAt": 1796077353,
+ "fetchedAtIso": "2026-11-30T22:22:33.000Z",
+ "markets": [
+  {
+   "marketId": "211420126205125",
+   "name": "MSFTx above $500 at Dec 4 21:00 UTC?",
+   "priceYes": 0.6702406341924315,
+   "initialPriceBps": 4500,
+   "startTs": 1795325391,
+   "endTs": 1796418000
+  },
+  {
+   "marketId": "6911339792347",
+   "name": "Will SOL close above $322 on Nov 29, 2026?",
+   "priceYes": 0.9979029992983506,
+   "initialPriceBps": 9900,
+   "startTs": 1795998528,
+   "endTs": 1796230472
+  },
+  {
+   "marketId": "166224946930732",
+   "name": "Will Solana chain fees be above $1.53B in November 2026?",
+   "priceYes": 0.9670480080789194,
+   "initialPriceBps": 5000,
+   "startTs": 1792908797,
+   "endTs": 1796083195
+  },
+  {
+   "marketId": "34670044014448",
+   "name": "Florian Wirtz→Liverpool?",
+   "priceYes": 0.21412936877332767,
+   "initialPriceBps": 6200,
+   "startTs": 1790773682,
+   "endTs": 1798549681
+  },
+  {
+   "marketId": "246628769784080",
+   "name": "RAIN:USW00094728:20261214-20261216:GE250:T1797224399",
+   "priceYes": 0.500000001292783,
+   "initialPriceBps": 5000,
+   "startTs": 1794340811,
+   "endTs": 1797224399
+  },
+  {
+   "marketId": "254937148804572",
+   "name": "BTC>58900@1796083200",
+   "priceYes": 0.35482404134870066,
+   "initialPriceBps": 4823,
+   "startTs": 1796061670,
+   "endTs": 1796083200
+  },
+  {
+   "marketId": "2496312262999",
+   "name": "SOL < 120 USD by 2026-12-06",
+   "priceYes": 0.5657964823045935,
+   "initialPriceBps": 5000,
+   "startTs": 1795941915,
+   "endTs": 1796601599
+  },
+  {
+   "marketId": "228078266373555",
+   "name": "RAIN:USW00024233:20261214-20261216:GE250:T1797235199",
+   "priceYes": 0.5582019638412568,
+   "initialPriceBps": 5000,
+   "startTs": 1794340813,
+   "endTs": 1797235199
+  },
+  {
+   "marketId": "1794376594777",
+   "name": "ETH<=1965.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.3926407656542439,
+   "initialPriceBps": 3911,
+   "startTs": 1794376594,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "140966583361553",
+   "name": "METAx pays a dividend by Dec 24 23:00 UTC?",
+   "priceYes": 0.6735461076711107,
+   "initialPriceBps": 6500,
+   "startTs": 1795325407,
+   "endTs": 1798153200
+  },
+  {
+   "marketId": "64725654321479",
+   "name": "Will SOL close above $200 on Dec 20, 2026?",
+   "priceYes": 0.5362845639936114,
+   "initialPriceBps": 5000,
+   "startTs": 1795314343,
+   "endTs": 1797811140
+  },
+  {
+   "marketId": "138386277431413",
+   "name": "Leny Yoro→Manchester United?",
+   "priceYes": 0.5619325581132225,
+   "initialPriceBps": 5100,
+   "startTs": 1790773686,
+   "endTs": 1803733686
+  },
+  {
+   "marketId": "142682581583464",
+   "name": "Pulse: ETH gas >= 5 gwei by Dec 3 UTC",
+   "priceYes": 0.09678544024701047,
+   "initialPriceBps": 1000,
+   "startTs": 1796070033,
+   "endTs": 1796328580
+  },
+  {
+   "marketId": "219028091617811",
+   "name": "SOL",
+   "priceYes": 0.8893547815310516,
+   "initialPriceBps": 3333,
+   "startTs": 1790591248,
+   "endTs": 1798761540
+  },
+  {
+   "marketId": "11274135090775",
+   "name": "GRAD DEMO 1796927927",
+   "priceYes": 0.5527012032782733,
+   "initialPriceBps": 5000,
+   "startTs": 1794335927,
+   "endTs": 1796927927
+  },
+  {
+   "marketId": "114851560055959",
+   "name": "GTA 6 wins Game of the Year at TGA 2026?",
+   "priceYes": 0.6353619268943658,
+   "initialPriceBps": 6000,
+   "startTs": 1795315434,
+   "endTs": 1796957032
+  },
+  {
+   "marketId": "1794376558192",
+   "name": "SOL<=75.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.00017063882321638468,
+   "initialPriceBps": 846,
+   "startTs": 1794376558,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "15586356199734",
+   "name": "0 (0 bps)",
+   "priceYes": 0.4666784221843547,
+   "initialPriceBps": 3333,
+   "startTs": 1791272609,
+   "endTs": 1799048603
+  },
+  {
+   "marketId": "148887192403815",
+   "name": "Will Alexandria Ocasio-Cortez win the 2028 Democratic presidenti",
+   "priceYes": 0.17016564138317092,
+   "initialPriceBps": 1705,
+   "startTs": 1795907615,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "1794376573379",
+   "name": "BTC>=77600.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.28982723502018437,
+   "initialPriceBps": 4156,
+   "startTs": 1794376575,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "1794376598493",
+   "name": "ETH>=2175.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.28053990748877644,
+   "initialPriceBps": 4115,
+   "startTs": 1794376599,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "180561884581269",
+   "name": "Will Fomo volume be above $2.46B in November 2026?",
+   "priceYes": 0.5000000084344574,
+   "initialPriceBps": 5000,
+   "startTs": 1794612104,
+   "endTs": 1796083195
+  },
+  {
+   "marketId": "253817229003219",
+   "name": "RAIN:USW00094846:20261208-20261209:GE100:T1796601600",
+   "priceYes": 0.5000000015402626,
+   "initialPriceBps": 5000,
+   "startTs": 1794332437,
+   "endTs": 1796601600
+  },
+  {
+   "marketId": "41494029544806",
+   "name": "PREC:6158731:20261214-20261216:GE50:T1797224399",
+   "priceYes": 0.5012347561932082,
+   "initialPriceBps": 5000,
+   "startTs": 1794344444,
+   "endTs": 1797224399
+  },
+  {
+   "marketId": "1794376609935",
+   "name": "ETH>=2275.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.000996105130972591,
+   "initialPriceBps": 1177,
+   "startTs": 1794376611,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "192238291020120",
+   "name": "SPYx pays a dividend by Dec 31 23:00 UTC?",
+   "priceYes": 0.7773426448519021,
+   "initialPriceBps": 7500,
+   "startTs": 1795325411,
+   "endTs": 1798758000
+  },
+  {
+   "marketId": "259100179654005",
+   "name": "AC SOL>71.61 @1796080326",
+   "priceYes": 0.500000001050122,
+   "initialPriceBps": 5000,
+   "startTs": 1796076727,
+   "endTs": 1796080327
+  },
+  {
+   "marketId": "75736947630026",
+   "name": "Will Project 0 TVL be above $58.8M on 31 Dec 2026?",
+   "priceYes": 0.5023089847773934,
+   "initialPriceBps": 5000,
+   "startTs": 1792860641,
+   "endTs": 1798761595
+  },
+  {
+   "marketId": "263307888940883",
+   "name": "Will the first finalized slot after close be even?",
+   "priceYes": 0.4259940527788303,
+   "initialPriceBps": 5000,
+   "startTs": 1796067323,
+   "endTs": 1796110582
+  },
+  {
+   "marketId": "164262771520753",
+   "name": "Pulse: JITO down 60+ min by Dec 3 UTC",
+   "priceYes": 0.047594538762695315,
+   "initialPriceBps": 500,
+   "startTs": 1796070035,
+   "endTs": 1796328579
+  },
+  {
+   "marketId": "177495681327322",
+   "name": "Will Jon Ossoff win the 2028 Democratic presidential nomination?",
+   "priceYes": 0.24319890275794376,
+   "initialPriceBps": 2435,
+   "startTs": 1795907973,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "71712012302460",
+   "name": "Hackathon registrations pass 1,500 by Dec 5?",
+   "priceYes": 0.5216848039601956,
+   "initialPriceBps": 4500,
+   "startTs": 1795290574,
+   "endTs": 1796511600
+  },
+  {
+   "marketId": "101506062986352",
+   "name": "BASIS|ETH|above|1600|1796504400",
+   "priceYes": 0.5837517848127501,
+   "initialPriceBps": 5000,
+   "startTs": 1796033656,
+   "endTs": 1796504401
+  },
+  {
+   "marketId": "97381942471434",
+   "name": "Will Fomo revenue be above $14.7M in November 2026?",
+   "priceYes": 0.0009221349443127025,
+   "initialPriceBps": 5000,
+   "startTs": 1794612196,
+   "endTs": 1796083195
+  },
+  {
+   "marketId": "103188120333390",
+   "name": "BASIS|BTC|above|59000|1796504400",
+   "priceYes": 0.4273592982941802,
+   "initialPriceBps": 5000,
+   "startTs": 1796033658,
+   "endTs": 1796504402
+  },
+  {
+   "marketId": "258110777896614",
+   "name": "1 (25bps)",
+   "priceYes": 0.72153372724682,
+   "initialPriceBps": 3333,
+   "startTs": 1791272611,
+   "endTs": 1799048603
+  },
+  {
+   "marketId": "152317046536404",
+   "name": "PREC:7025251:20261214-20261216:GE50:T1797224399",
+   "priceYes": 0.5000000012922836,
+   "initialPriceBps": 5000,
+   "startTs": 1794344445,
+   "endTs": 1797224399
+  },
+  {
+   "marketId": "54084564580106",
+   "name": "Will Mark Kelly win the 2028 Democratic presidential nomination?",
+   "priceYes": 0.019365127179941044,
+   "initialPriceBps": 195,
+   "startTs": 1795907987,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "278173333029995",
+   "name": "Viktor Gyökeres→Arsenal?",
+   "priceYes": 0.5571324685279413,
+   "initialPriceBps": 5400,
+   "startTs": 1790773683,
+   "endTs": 1801141683
+  },
+  {
+   "marketId": "251536007075451",
+   "name": "Will Gretchen Whitmer win the 2028 Democratic presidential nomin",
+   "priceYes": 0.5000000010007009,
+   "initialPriceBps": 5000,
+   "startTs": 1795907968,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "95266440173419",
+   "name": "Will SOL trade above $300 by Nov 30, 2026?",
+   "priceYes": 0.0001,
+   "initialPriceBps": 2500,
+   "startTs": 1790591241,
+   "endTs": 1796083140
+  },
+  {
+   "marketId": "93632375986149",
+   "name": "PREC:6158731:20261214-20261216:GE100:T1797224399",
+   "priceYes": 0.5122657027935222,
+   "initialPriceBps": 5000,
+   "startTs": 1794341859,
+   "endTs": 1797224399
+  },
+  {
+   "marketId": "42327461841654",
+   "name": "BTC",
+   "priceYes": 0.22613501230467148,
+   "initialPriceBps": 3333,
+   "startTs": 1790591245,
+   "endTs": 1798761540
+  },
+  {
+   "marketId": "61463219956841",
+   "name": "QQQx pays a dividend by Dec 31 23:00 UTC?",
+   "priceYes": 0.5000000010658088,
+   "initialPriceBps": 5000,
+   "startTs": 1795325404,
+   "endTs": 1798758000
+  },
+  {
+   "marketId": "124069497674077",
+   "name": "Will Michelle Obama win the 2028 Democratic presidential nominat",
+   "priceYes": 0.5000000010007009,
+   "initialPriceBps": 5000,
+   "startTs": 1795907986,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "132104554644787",
+   "name": "Pulse: SOL <= $63.20 on Dec 3 UTC",
+   "priceYes": 0.024802548450320372,
+   "initialPriceBps": 300,
+   "startTs": 1796070028,
+   "endTs": 1796328579
+  },
+  {
+   "marketId": "9638676802948",
+   "name": "2 (50bps)",
+   "priceYes": 0.9637504973437121,
+   "initialPriceBps": 3333,
+   "startTs": 1791272613,
+   "endTs": 1799048603
+  },
+  {
+   "marketId": "103134383813861",
+   "name": "Xi Jinping out before 2027?",
+   "priceYes": 0.018475564900993113,
+   "initialPriceBps": 215,
+   "startTs": 1795907610,
+   "endTs": 1798779540
+  },
+  {
+   "marketId": "156786324861478",
+   "name": "Will Metadao volume be above $21.7M in November 2026?",
+   "priceYes": 0.0001,
+   "initialPriceBps": 5000,
+   "startTs": 1794520366,
+   "endTs": 1796083195
+  },
+  {
+   "marketId": "210920070424246",
+   "name": "GTA 6 sells 40M+ copies by Dec 5?",
+   "priceYes": 0.587668204832887,
+   "initialPriceBps": 5500,
+   "startTs": 1795315491,
+   "endTs": 1796438690
+  },
+  {
+   "marketId": "109066060509466",
+   "name": "Will China invade Taiwan by end of 2026?",
+   "priceYes": 0.00214762053830303,
+   "initialPriceBps": 220,
+   "startTs": 1795298058,
+   "endTs": 1798779540
+  },
+  {
+   "marketId": "254165269377323",
+   "name": "GOOGLx pays a dividend by Dec 20 23:00 UTC?",
+   "priceYes": 0.677785688075197,
+   "initialPriceBps": 6500,
+   "startTs": 1795325400,
+   "endTs": 1797807600
+  },
+  {
+   "marketId": "223240864681039",
+   "name": "Will SOL close above $72 by 2026-12-01 00:44 UTC?",
+   "priceYes": 0.5000000012975192,
+   "initialPriceBps": 5000,
+   "startTs": 1796064244,
+   "endTs": 1796085843
+  },
+  {
+   "marketId": "176011334214632",
+   "name": "Inter win",
+   "priceYes": 0.28758039921043105,
+   "initialPriceBps": 3333,
+   "startTs": 1796018464,
+   "endTs": 1796162400
+  },
+  {
+   "marketId": "143596288943156",
+   "name": "Major CEX insolvent in 2026?",
+   "priceYes": 0.011158841645590722,
+   "initialPriceBps": 210,
+   "startTs": 1795367913,
+   "endTs": 1798779600
+  },
+  {
+   "marketId": "163971733895703",
+   "name": "Draw",
+   "priceYes": 0.2875823906840505,
+   "initialPriceBps": 3333,
+   "startTs": 1796018467,
+   "endTs": 1796162400
+  },
+  {
+   "marketId": "14524515165604493560",
+   "name": "Graduates by 2026-12-02T16:38Z?",
+   "priceYes": 0.5000000011525438,
+   "initialPriceBps": 5000,
+   "startTs": 1795970338,
+   "endTs": 1796229538
+  },
+  {
+   "marketId": "1794376586362",
+   "name": "BTC>=81300.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.0008080034476961595,
+   "initialPriceBps": 1131,
+   "startTs": 1794376587,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "116879992506907",
+   "name": "Will BTC close above $61,000 tomorrow?",
+   "priceYes": 0.5996957102128593,
+   "initialPriceBps": 5000,
+   "startTs": 1796018452,
+   "endTs": 1796083200
+  },
+  {
+   "marketId": "261190913058393",
+   "name": "Solana goes down before 2027?",
+   "priceYes": 0.057042106938217596,
+   "initialPriceBps": 800,
+   "startTs": 1795367911,
+   "endTs": 1798758000
+  },
+  {
+   "marketId": "1794376552576",
+   "name": "SOL>=87.50 by 2026-12-04 08:00Z",
+   "priceYes": 0.4684718533156377,
+   "initialPriceBps": 4100,
+   "startTs": 1794376552,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "9355045662297981977",
+   "name": "Graduates by 2026-12-02T07:56Z?",
+   "priceYes": 0.5000000012323356,
+   "initialPriceBps": 5000,
+   "startTs": 1795938982,
+   "endTs": 1796198182
+  },
+  {
+   "marketId": "58586403751464",
+   "name": "PREC:6158731:20261214-20261216:GE250:T1797224399",
+   "priceYes": 0.5000000012922832,
+   "initialPriceBps": 5000,
+   "startTs": 1794344446,
+   "endTs": 1797224399
+  },
+  {
+   "marketId": "129470654944888",
+   "name": "USD/NGN > 1700 NGN by 2026-12-31",
+   "priceYes": 0.7775570947695345,
+   "initialPriceBps": 5000,
+   "startTs": 1794776625,
+   "endTs": 1798761599
+  },
+  {
+   "marketId": "1794376579198",
+   "name": "BTC<=66500.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.00014588137231064113,
+   "initialPriceBps": 822,
+   "startTs": 1794376580,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "268007907150264",
+   "name": "Will Wes Moore win the 2028 Democratic presidential nomination?",
+   "priceYes": 0.020360660577128986,
+   "initialPriceBps": 205,
+   "startTs": 1795907961,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "200021726247288",
+   "name": "Will J.B. Pritzker win the 2028 Democratic presidential nominati",
+   "priceYes": 0.017374377387059547,
+   "initialPriceBps": 175,
+   "startTs": 1795907977,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "118031939727073",
+   "name": "Will Andy Beshear win the 2028 Democratic presidential nominatio",
+   "priceYes": 0.032314907784004976,
+   "initialPriceBps": 325,
+   "startTs": 1795907970,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "72914799304163",
+   "name": "Will SOL close above $75 on Dec 5 2026?",
+   "priceYes": 0.4424771953229437,
+   "initialPriceBps": 5000,
+   "startTs": 1795037636,
+   "endTs": 1796472000
+  },
+  {
+   "marketId": "70080835380258",
+   "name": "Will Jensen Huang rejoin NVIDIA by December 31, 2026?",
+   "priceYes": 0.0001,
+   "initialPriceBps": 605,
+   "startTs": 1795297185,
+   "endTs": 1798779540
+  },
+  {
+   "marketId": "4398885843278",
+   "name": "Will Raphael Warnock win the 2028 Democratic presidential nomina",
+   "priceYes": 0.036302157405472046,
+   "initialPriceBps": 365,
+   "startTs": 1795907980,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "242668466668866",
+   "name": "Will the Fed cut rates in December 2026?",
+   "priceYes": 0.46173592478873693,
+   "initialPriceBps": 5000,
+   "startTs": 1790591242,
+   "endTs": 1797811140
+  },
+  {
+   "marketId": "21900891012513",
+   "name": "NVDA EPS beats consensus",
+   "priceYes": 0.594893096820345,
+   "initialPriceBps": 5200,
+   "startTs": 1794593101,
+   "endTs": 1796407531
+  },
+  {
+   "marketId": "28561100231944",
+   "name": "SOL < 1 USD by 2026-12-31",
+   "priceYes": 0.571021954962756,
+   "initialPriceBps": 5000,
+   "startTs": 1794820079,
+   "endTs": 1798761599
+  },
+  {
+   "marketId": "142766499530809",
+   "name": "SOL",
+   "priceYes": 0.31269815272012425,
+   "initialPriceBps": 3333,
+   "startTs": 1795314484,
+   "endTs": 1798761540
+  },
+  {
+   "marketId": "1794376571425",
+   "name": "BTC<=70200.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.2536603214238519,
+   "initialPriceBps": 3993,
+   "startTs": 1794376571,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "186825802714779",
+   "name": "Will Mark Cuban win the 2028 Democratic presidential nomination?",
+   "priceYes": 0.5000000010007009,
+   "initialPriceBps": 5000,
+   "startTs": 1795907975,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "97653217836568",
+   "name": "Will BTC close above $59600 by 2026-12-01 00:45 UTC?",
+   "priceYes": 0.5000000012929096,
+   "initialPriceBps": 5000,
+   "startTs": 1796064343,
+   "endTs": 1796085942
+  },
+  {
+   "marketId": "33768657029035",
+   "name": "Michael Olise→Bayern Munich?",
+   "priceYes": 0.7605051821392039,
+   "initialPriceBps": 6700,
+   "startTs": 1790773685,
+   "endTs": 1799413685
+  },
+  {
+   "marketId": "51388048500191",
+   "name": "Will Tim Walz win the 2028 Democratic presidential nomination?",
+   "priceYes": 0.5000000010007009,
+   "initialPriceBps": 5000,
+   "startTs": 1795907984,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "256225671001075",
+   "name": "Anchor tags a new release by Dec 5?",
+   "priceYes": 0.33548159615905965,
+   "initialPriceBps": 4000,
+   "startTs": 1795290566,
+   "endTs": 1796511600
+  },
+  {
+   "marketId": "78042491051952",
+   "name": "Will Cory Booker win the 2028 Democratic presidential nomination",
+   "priceYes": 0.5000000010007009,
+   "initialPriceBps": 5000,
+   "startTs": 1795907982,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "193463144398966",
+   "name": "Will SOL close above $72 by 2026-12-01 00:43 UTC?",
+   "priceYes": 0.5000000012994994,
+   "initialPriceBps": 5000,
+   "startTs": 1796064202,
+   "endTs": 1796085801
+  },
+  {
+   "marketId": "17219629419779",
+   "name": "GTA 6 Online announced before Dec 5?",
+   "priceYes": 0.17761697106986263,
+   "initialPriceBps": 3000,
+   "startTs": 1795315550,
+   "endTs": 1796438749
+  },
+  {
+   "marketId": "276308863051962",
+   "name": "USD/NGN > 1700 NGN by 2026-12-31",
+   "priceYes": 0.5709329018498,
+   "initialPriceBps": 5000,
+   "startTs": 1794830063,
+   "endTs": 1798761599
+  },
+  {
+   "marketId": "267567350943366",
+   "name": "Will BTC close above $100k on Dec 31, 2026?",
+   "priceYes": 0.38701583059959643,
+   "initialPriceBps": 4000,
+   "startTs": 1795314364,
+   "endTs": 1798761540
+  },
+  {
+   "marketId": "99143180654174",
+   "name": "RAIN:USW00094728:20261208-20261209:GE100:T1796601600",
+   "priceYes": 0.5000630142123592,
+   "initialPriceBps": 5000,
+   "startTs": 1794332436,
+   "endTs": 1796601600
+  },
+  {
+   "marketId": "266110045030271",
+   "name": "ETH",
+   "priceYes": 0.31269760101291616,
+   "initialPriceBps": 3333,
+   "startTs": 1795314462,
+   "endTs": 1798761540
+  },
+  {
+   "marketId": "4841140355657",
+   "name": "BTC",
+   "priceYes": 0.31269659791448706,
+   "initialPriceBps": 3333,
+   "startTs": 1795314422,
+   "endTs": 1798761540
+  },
+  {
+   "marketId": "205140797441771",
+   "name": "SOL>70.8@1796083200",
+   "priceYes": 0.4274005563572556,
+   "initialPriceBps": 4962,
+   "startTs": 1796061668,
+   "endTs": 1796083200
+  },
+  {
+   "marketId": "128963182366462",
+   "name": "RAIN:USW00012839:20261214-20261216:GE100:T1797224399",
+   "priceYes": 0.5000000012927834,
+   "initialPriceBps": 5000,
+   "startTs": 1794340810,
+   "endTs": 1797224399
+  },
+  {
+   "marketId": "56011146245127",
+   "name": "Will Stephen A. Smith win the 2028 Democratic presidential nomin",
+   "priceYes": 0.5000000010007009,
+   "initialPriceBps": 5000,
+   "startTs": 1795907962,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "201712426718019",
+   "name": "Will Bitcoin dip to $55,000 by December 31, 2026?",
+   "priceYes": 0.5932483603228682,
+   "initialPriceBps": 5850,
+   "startTs": 1795292138,
+   "endTs": 1798779600
+  },
+  {
+   "marketId": "51845786396063",
+   "name": "BASIS|SOL|above|72|1796504400",
+   "priceYes": 0.4056229112339325,
+   "initialPriceBps": 5000,
+   "startTs": 1796033655,
+   "endTs": 1796504400
+  },
+  {
+   "marketId": "6341783357271",
+   "name": "Will BTC close above $150k on Dec 31, 2026?",
+   "priceYes": 0.18012094451604244,
+   "initialPriceBps": 3000,
+   "startTs": 1790591243,
+   "endTs": 1798761540
+  },
+  {
+   "marketId": "16868085169749",
+   "name": "RAIN:USW00024233:20261214-20261216:GE50:T1797235199",
+   "priceYes": 0.5000000012905534,
+   "initialPriceBps": 5000,
+   "startTs": 1794340809,
+   "endTs": 1797235199
+  },
+  {
+   "marketId": "1794376564030",
+   "name": "SOL>=91.50 by 2026-12-04 08:00Z",
+   "priceYes": 0.0010138257304064258,
+   "initialPriceBps": 1181,
+   "startTs": 1794376564,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "232368492679186",
+   "name": "Will Josh Shapiro win the 2028 Democratic presidential nominatio",
+   "priceYes": 0.061241363144306726,
+   "initialPriceBps": 615,
+   "startTs": 1795907959,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "23495640299701",
+   "name": "Luis Díaz→Bayern Munich?",
+   "priceYes": 0.6398480921528975,
+   "initialPriceBps": 5800,
+   "startTs": 1790773684,
+   "endTs": 1798549684
+  },
+  {
+   "marketId": "219771498730489",
+   "name": "GRAD USDC 1798223927",
+   "priceYes": 0.5406783677493163,
+   "initialPriceBps": 5000,
+   "startTs": 1794335932,
+   "endTs": 1798223932
+  },
+  {
+   "marketId": "269907283909844",
+   "name": "This hackathon gets 150+ project submissions?",
+   "priceYes": 0.6822344609999131,
+   "initialPriceBps": 5000,
+   "startTs": 1795290571,
+   "endTs": 1796558400
+  },
+  {
+   "marketId": "6098058931798",
+   "name": "SOL > $71.12 by 22:48?",
+   "priceYes": 0.5000000012660157,
+   "initialPriceBps": 5000,
+   "startTs": 1796075288,
+   "endTs": 1796078886
+  },
+  {
+   "marketId": "980990625704",
+   "name": "Will MetaDAO Dex volume cross $30M in November month ?",
+   "priceYes": 0.4835469007497795,
+   "initialPriceBps": 5000,
+   "startTs": 1794153813,
+   "endTs": 1796745797
+  },
+  {
+   "marketId": "224177206805228",
+   "name": "RAIN:USW00094846:20261214-20261216:GE50:T1797227999",
+   "priceYes": 0.5000000012920358,
+   "initialPriceBps": 5000,
+   "startTs": 1794340812,
+   "endTs": 1797227999
+  },
+  {
+   "marketId": "192837787155550",
+   "name": "ETH",
+   "priceYes": 0.2261350399741483,
+   "initialPriceBps": 3333,
+   "startTs": 1790591247,
+   "endTs": 1798761540
+  },
+  {
+   "marketId": "1794376550275",
+   "name": "SOL<=79.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.22697433621869134,
+   "initialPriceBps": 3866,
+   "startTs": 1794376550,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "190614417354651",
+   "name": "ETH < 41.7 USD by 2026-12-20",
+   "priceYes": 0.644010650688395,
+   "initialPriceBps": 5000,
+   "startTs": 1794826369,
+   "endTs": 1797811199
+  },
+  {
+   "marketId": "271535285161097",
+   "name": "Will SOL close above $72 by 2026-12-01 00:45 UTC?",
+   "priceYes": 0.5000000012947161,
+   "initialPriceBps": 5000,
+   "startTs": 1796064304,
+   "endTs": 1796085903
+  },
+  {
+   "marketId": "210393835067292",
+   "name": "NVDAx pays a dividend by Dec 31 23:00 UTC?",
+   "priceYes": 0.7235467612788993,
+   "initialPriceBps": 7000,
+   "startTs": 1795325396,
+   "endTs": 1798758000
+  },
+  {
+   "marketId": "91247355820039",
+   "name": "Will Kamala Harris win the 2028 Democratic presidential nominati",
+   "priceYes": 0.046274350620553184,
+   "initialPriceBps": 465,
+   "startTs": 1795907966,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "137588721899693",
+   "name": "pm-AMM repo hits 25 GitHub stars by Dec 5?",
+   "priceYes": 0.12902336490256605,
+   "initialPriceBps": 2500,
+   "startTs": 1795290568,
+   "endTs": 1796511600
+  },
+  {
+   "marketId": "157548488942231",
+   "name": "PREC:7025251:20261214-20261216:GE100:T1797224399",
+   "priceYes": 0.5000000012926389,
+   "initialPriceBps": 5000,
+   "startTs": 1794341860,
+   "endTs": 1797224399
+  },
+  {
+   "marketId": "275590274849187",
+   "name": "Will Solana chain TVL be above $5.4B on 30 Nov 2026?",
+   "priceYes": 0.5000000084350289,
+   "initialPriceBps": 5000,
+   "startTs": 1794611892,
+   "endTs": 1796083195
+  },
+  {
+   "marketId": "65550598100662",
+   "name": "Genoa win",
+   "priceYes": 0.2875850460246358,
+   "initialPriceBps": 3333,
+   "startTs": 1796018471,
+   "endTs": 1796162400
+  },
+  {
+   "marketId": "38304258907955",
+   "name": "Will Pete Buttigieg win the 2028 Democratic presidential nominat",
+   "priceYes": 0.05625135386517782,
+   "initialPriceBps": 565,
+   "startTs": 1795907957,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "221342755317866",
+   "name": "Will Gavin Newsom win the 2028 Democratic presidential nominatio",
+   "priceYes": 0.08820031228780295,
+   "initialPriceBps": 885,
+   "startTs": 1795907613,
+   "endTs": 1857272340
+  },
+  {
+   "marketId": "1794376604209",
+   "name": "ETH<=1865.00 by 2026-12-04 08:00Z",
+   "priceYes": 0.00017735507029276176,
+   "initialPriceBps": 852,
+   "startTs": 1794376605,
+   "endTs": 1796371200
+  },
+  {
+   "marketId": "38722199198373",
+   "name": "Will I walk 7,000 steps today?",
+   "priceYes": 0.5,
+   "initialPriceBps": 5000,
+   "startTs": 1796013963,
+   "endTs": 1796079600
+  },
+  {
+   "marketId": "92053030019632",
+   "name": "Sutli demo: SOL above $75 at 12-05 21:00 UTC?",
+   "priceYes": 0.7379626098229155,
+   "initialPriceBps": 5000,
+   "startTs": 1795450744,
+   "endTs": 1796504399
+  }
+ ]
+}
